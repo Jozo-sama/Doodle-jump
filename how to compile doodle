@@ -1,0 +1,1 @@
+ g++ main.cpp Game.cpp Doodle.cpp Plateform.cpp GreenPlateform.cpp BluePlateform.cpp WhitePlateform.cpp CassablePlateform.cpp GrayPlateform.cpp MovePlateform.cpp BalancingPlateform.cpp DestructiblePlateform.cpp ressort.cpp Trampoline.cpp Shield.cpp Rocket.cpp Hat.cpp Shoe.cpp -o jeu -I include -L lib -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -lSDL2_mixer -lSDL2_ttf
